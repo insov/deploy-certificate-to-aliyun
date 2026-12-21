@@ -52,18 +52,18 @@ jobs:
 ### 3.1 步骤1：检出代码
 ```yaml
 - name: Checkout repository
-  uses: actions/checkout@v2
+  uses: actions/checkout@v7
 ```
-- 使用`actions/checkout@v2`动作将代码仓库检出到GitHub Actions运行器中
+- 使用`actions/checkout@v7`动作将代码仓库检出到GitHub Actions运行器中
 
 ### 3.2 步骤2：设置Python环境
 ```yaml
 - name: Set up Python
-  uses: actions/setup-python@v2
+  uses: actions/setup-python@v7
   with:
-    python-version: '3.8'
+    python-version: '3.12'
 ```
-- 使用`actions/setup-python@v2`动作安装Python 3.8环境
+- 使用`actions/setup-python@v7`动作安装Python 3.12环境
 
 ### 3.3 步骤3：安装acme.sh
 ```yaml
